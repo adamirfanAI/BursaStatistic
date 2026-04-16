@@ -1,0 +1,5 @@
+Flask>=3.0.0
+cloudscraper>=1.2.71
+pdfplumber>=0.11.0
+streamlit>=1.44.0
+requests>=2.32.0
